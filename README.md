@@ -2,7 +2,7 @@
 <!-- BANNER IMAGE                                 -->
 <!-- ============================================ -->
 <p align="center">
-  <img src="assets/codebymonirbanner.png" width="100%"  loading="lazy" />
+  <img src="assets/codebymonirbanner.jpg" width="100%"  loading="lazy" />
 </p>
 
 <!-- ============================================ -->
